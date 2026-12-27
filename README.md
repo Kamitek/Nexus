@@ -2,10 +2,11 @@
 
 **Dans Minecraft, votre table de craft est verrouillée. Pour l'ouvrir, réussissez une salle de Celeste, une map de Trackmania ou une map d'osu!.**
 
-Nexus est un programme Windows gratuit qui relie Minecraft, Stardew Valley ou Celeste à d'autres jeux. Quand vous touchez un élément verrouillé, une épreuve vous est proposée dans un autre jeu. Réussissez-la : vous revenez dans votre jeu et l'élément est débloqué.
+Nexus est un programme Windows gratuit qui relie Minecraft, Stardew Valley, BioShock Remastered ou Celeste à d'autres jeux. Quand vous touchez un élément verrouillé, une épreuve vous est proposée dans un autre jeu. Réussissez-la : vous revenez dans votre jeu et l'élément est débloqué.
 
 - **Avec Minecraft**, le but est de battre l'Ender Dragon. Les verrous changent à chaque partie, et vous choisissez combien il y en a. Deux versions au choix : la récente ou la 1.16.1, celle des speedrunners.
 - **Avec Stardew Valley**, des outils, des machines, des bâtiments, des lieux et des graines sont verrouillés. Le but, au choix : le centre communautaire, l'étage 120 de la mine ou une somme d'argent.
+- **Avec BioShock Remastered**, toutes les armes, tous les plasmides et tous les fortifiants sont verrouillés, dès la clé à molette. Le but est de battre le boss final.
 - **Avec Celeste**, les ressorts, les cristaux, les bulles et d'autres objets sont verrouillés. Le but est de finir le Sommet, Core ou Farewell, au choix.
 
 ![Page d'accueil de Nexus](accueil.png)
@@ -19,7 +20,7 @@ Au premier lancement, Windows peut afficher « Windows a protégé votre ordinat
 ## Il vous faut
 
 - Windows 10 ou 11 (64 bits).
-- Un jeu principal : **Minecraft Java Edition**, déjà ouvert au moins une fois avec votre compte, **Stardew Valley** 1.6 (Steam ou GOG) ou **Celeste**.
+- Un jeu principal : **Minecraft Java Edition**, déjà ouvert au moins une fois avec votre compte, **Stardew Valley** 1.6 (Steam ou GOG), **BioShock Remastered** (Steam, à laisser ouvert) ou **Celeste**.
 - Au moins un autre de ces jeux, pour les épreuves :
   - **Celeste** (Steam ou Epic). Avec Steam, laissez Steam ouvert ;
   - **Trackmania**, le jeu de 2020. L'accès Club est sans doute nécessaire pour les maps de la communauté. Sans lui, choisissez « Trackmania (campagne) » ;
@@ -31,7 +32,7 @@ Au premier lancement, Windows peut afficher « Windows a protégé votre ordinat
 2. Choisissez vos jeux et leur difficulté.
 3. Dans « Vos jeux », suivez les boutons **Préparer** ou **Ouvrir**. Nexus installe ce qu'il faut, avec votre accord.
 4. Avec Minecraft : dans son launcher, choisissez le profil **Nexus**, à gauche du bouton Jouer (**Nexus 1.16.1** pour cette version).
-5. Cliquez sur **Lancer la partie** dans Nexus. Dans Minecraft, créez ensuite un nouveau monde. Dans Stardew Valley, choisissez « Nouveau ». Dans Celeste, l'histoire commence toute seule.
+5. Cliquez sur **Lancer la partie** dans Nexus. Dans Minecraft, créez ensuite un nouveau monde. Dans Stardew Valley, choisissez « Nouveau ». Dans Celeste, l'histoire commence toute seule. Pour BioShock, lancez la partie dans Nexus **avant** d'ouvrir le jeu, puis choisissez « Nouvelle partie ».
 
 L'onglet **Aide** de Nexus répond aux questions courantes.
 
@@ -50,4 +51,4 @@ Dans Nexus, ouvrez **Aide**, puis **Exporter les journaux**. Décrivez le probl�
 
 Nexus est en version d'essai.
 
-Nexus n'est affilié ni à Mojang, ni à Microsoft, ni à Maddy Makes Games, ni à ConcernedApe, ni à Ubisoft Nadeo, ni à ppy (osu!), ni à Trackmania Exchange, ni aux sites de maps osu!. Aucun fichier de ces jeux n'est distribué. Les licences des éléments fournis sont installées avec Nexus, dans le dossier `licences`.
+Nexus n'est affilié ni à Mojang, ni à Microsoft, ni à Maddy Makes Games, ni à ConcernedApe, ni à 2K, ni à Ubisoft Nadeo, ni à ppy (osu!), ni à Trackmania Exchange, ni aux sites de maps osu!. Aucun fichier de ces jeux n'est distribué. Les licences des éléments fournis sont installées avec Nexus, dans le dossier `licences`.
