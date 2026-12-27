@@ -4,7 +4,7 @@
 
 Nexus est un programme Windows gratuit qui relie Minecraft, Stardew Valley ou Celeste à d'autres jeux. Quand vous touchez un élément verrouillé, une épreuve vous est proposée dans un autre jeu. Réussissez-la : vous revenez dans votre jeu et l'élément est débloqué.
 
-- **Avec Minecraft**, le but est de battre l'Ender Dragon. Les verrous changent à chaque partie, et vous choisissez combien il y en a.
+- **Avec Minecraft**, le but est de battre l'Ender Dragon. Les verrous changent à chaque partie, et vous choisissez combien il y en a. Deux versions au choix : la récente ou la 1.16.1, celle des speedrunners.
 - **Avec Stardew Valley**, des outils, des machines, des bâtiments, des lieux et des graines sont verrouillés. Le but, au choix : le centre communautaire, l'étage 120 de la mine ou une somme d'argent.
 - **Avec Celeste**, les ressorts, les cristaux, les bulles et d'autres objets sont verrouillés. Le but est de finir le Sommet, Core ou Farewell, au choix.
 
@@ -30,7 +30,7 @@ Au premier lancement, Windows peut afficher « Windows a protégé votre ordinat
 1. Installez Nexus et ouvrez-le.
 2. Choisissez vos jeux et leur difficulté.
 3. Dans « Vos jeux », suivez les boutons **Préparer** ou **Ouvrir**. Nexus installe ce qu'il faut, avec votre accord.
-4. Avec Minecraft : dans son launcher, choisissez le profil **Nexus**, à gauche du bouton Jouer.
+4. Avec Minecraft : dans son launcher, choisissez le profil **Nexus**, à gauche du bouton Jouer (**Nexus 1.16.1** pour cette version).
 5. Cliquez sur **Lancer la partie** dans Nexus. Dans Minecraft, créez ensuite un nouveau monde. Dans Stardew Valley, choisissez « Nouveau ». Dans Celeste, l'histoire commence toute seule.
 
 L'onglet **Aide** de Nexus répond aux questions courantes.
