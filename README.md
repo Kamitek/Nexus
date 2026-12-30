@@ -4,7 +4,7 @@
 
 Nexus est un programme Windows gratuit qui relie Minecraft, Stardew Valley, BioShock Remastered, Celeste ou The Binding of Isaac à d'autres jeux. Quand vous touchez un élément verrouillé, une épreuve vous est proposée dans un autre jeu. Réussissez-la : vous revenez dans votre jeu et l'élément est débloqué.
 
-- **Avec Minecraft**, le but est de battre l'Ender Dragon. Les verrous changent à chaque partie, et vous choisissez combien il y en a. Si vous mourez, une épreuve est à réussir pour réapparaître. Deux versions au choix : la récente ou la 1.16.1, celle des speedrunners. **Jouable à deux**, chacun sur son PC.
+- **Avec Minecraft**, le but est de battre l'Ender Dragon. Les verrous changent à chaque partie, et vous choisissez combien il y en a. Si vous mourez, une épreuve est à réussir pour réapparaître. Les notifications ressemblent à celles du jeu. Deux versions au choix : la récente ou la 1.16.1, celle des speedrunners. **Jouable à deux**, chacun sur son PC.
 - **Avec Stardew Valley**, des outils, des machines, des bâtiments, des lieux et des graines sont verrouillés. Le but, au choix : le centre communautaire, l'étage 120 de la mine ou une somme d'argent.
 - **Avec BioShock Remastered**, toutes les armes, tous les plasmides et tous les fortifiants sont verrouillés, dès la clé à molette. Le but est de battre le boss final.
 - **Avec The Binding of Isaac**, l'épreuve remplace le prix : chaque salle payante, chaque étage, chaque objet payant ou puissant a la sienne. Le but, au choix : de Maman à The Beast, en une seule vie.
