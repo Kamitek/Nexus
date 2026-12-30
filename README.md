@@ -1,6 +1,6 @@
 # Nexus
 
-**Dans Minecraft, votre table de craft est verrouillée. Pour l'ouvrir, réussissez une salle de Celeste, une map de Trackmania, une map d'osu! ou un combat de boss de The Binding of Isaac ou d'Elden Ring.**
+**Dans Minecraft, votre table de craft est verrouillée. Pour l'ouvrir, réussissez une salle de Celeste, une map de Trackmania, une map d'osu!, un combat de boss de The Binding of Isaac ou d'Elden Ring, ou un combat d'Undertale.**
 
 Nexus est un programme Windows gratuit qui relie Minecraft, Stardew Valley, BioShock Remastered, Celeste ou The Binding of Isaac à d'autres jeux. Quand vous touchez un élément verrouillé, une épreuve vous est proposée dans un autre jeu. Réussissez-la : vous revenez dans votre jeu et l'élément est débloqué.
 
@@ -26,6 +26,7 @@ Au premier lancement, Windows peut afficher « Windows a protégé votre ordinat
   - **Celeste** (Steam ou Epic). Avec Steam, laissez Steam ouvert ;
   - **The Binding of Isaac: Rebirth** avec l'extension Repentance (Steam, à laisser ouvert) : des combats de boss, avec un équipement donné ;
   - **Elden Ring** (Steam, à laisser ouvert) : des combats de boss, avec un personnage déjà équipé. Il reste ouvert à côté du jeu principal : 16 Go de mémoire sont conseillés ;
+  - **Undertale** (Steam) : des combats à gagner en tuant l'adversaire, car l'épargner ne compte pas. Votre partie n'est pas touchée ;
   - **Trackmania**, le jeu de 2020. L'accès Club est sans doute nécessaire pour les maps de la communauté. Sans lui, choisissez « Trackmania (campagne) » ;
   - **osu!** dans sa version récente (« lazer »), gratuite.
 
@@ -33,9 +34,10 @@ Au premier lancement, Windows peut afficher « Windows a protégé votre ordinat
 
 1. Installez Nexus et ouvrez-le.
 2. Choisissez vos jeux et leur difficulté.
-3. Dans « Vos jeux », suivez les boutons **Préparer** ou **Ouvrir**. Nexus installe ce qu'il faut, avec votre accord.
-4. Avec Minecraft : dans son launcher, choisissez le profil **Nexus**, à gauche du bouton Jouer (**Nexus 1.16.1** pour cette version).
-5. Cliquez sur **Lancer la partie** dans Nexus. Dans Minecraft, créez ensuite un nouveau monde. Dans Stardew Valley, choisissez « Nouveau ». Dans Celeste, l'histoire commence toute seule. Pour BioShock et Isaac, lancez la partie dans Nexus **avant** d'ouvrir le jeu, puis choisissez « Nouvelle partie » (« New Run » dans Isaac).
+3. Dans « Vos jeux », cliquez sur **Préparer** à côté des jeux qui le demandent. Nexus installe ce qu'il faut, avec votre accord. Avec Trackmania, ouvrez-le dès maintenant.
+4. Cliquez sur **Lancer la partie**, puis sur **Ouvrir** à côté de vos jeux.
+5. Avec Minecraft : dans son launcher, choisissez le profil **Nexus**, à gauche du bouton Jouer (**Nexus 1.16.1** pour cette version).
+6. Dans Minecraft, créez un nouveau monde. Dans Stardew Valley, choisissez « Nouveau ». Dans Celeste, l'histoire commence toute seule. Dans BioShock et Isaac, choisissez « Nouvelle partie » (« New Run » dans Isaac).
 
 L'onglet **Aide** de Nexus répond aux questions courantes.
 
