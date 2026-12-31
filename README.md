@@ -21,8 +21,8 @@ Au premier lancement, Windows peut afficher « Windows a protégé votre ordinat
 ## Il vous faut
 
 - Windows 10 ou 11 (64 bits).
-- Un jeu principal : **Minecraft Java Edition**, déjà ouvert au moins une fois avec votre compte, **Stardew Valley** 1.6 (Steam ou GOG), **BioShock Remastered** (Steam, à laisser ouvert), **The Binding of Isaac: Rebirth** avec l'extension Repentance (Steam, à laisser ouvert) ou **Celeste**.
-- Au moins un autre de ces jeux, pour les épreuves (Celeste et Isaac ne peuvent pas être principal et secondaire dans la même partie) :
+- Un jeu principal : **Minecraft Java Edition**, déjà ouvert au moins une fois avec votre compte, **Stardew Valley** 1.6 (Steam ou GOG), **BioShock Remastered** (Steam, à laisser ouvert), **The Binding of Isaac: Rebirth** avec l'extension Repentance (Steam, à laisser ouvert), **Undertale** (Steam) ou **Celeste**.
+- Au moins un autre de ces jeux, pour les épreuves (Celeste, Isaac et Undertale ne peuvent pas être principal et secondaire dans la même partie) :
   - **Celeste** (Steam ou Epic). Avec Steam, laissez Steam ouvert ;
   - **The Binding of Isaac: Rebirth** avec l'extension Repentance (Steam, à laisser ouvert) : des combats de boss, avec un équipement donné ;
   - **Elden Ring** (Steam, à laisser ouvert) : des combats de boss, avec un personnage déjà équipé. Il reste ouvert à côté du jeu principal : 16 Go de mémoire sont conseillés ;
