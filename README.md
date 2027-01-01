@@ -21,7 +21,7 @@ Au premier lancement, Windows peut afficher « Windows a protégé votre ordinat
 ## Il vous faut
 
 - Windows 10 ou 11 (64 bits).
-- Un jeu principal : **Minecraft Java Edition**, déjà ouvert au moins une fois avec votre compte, **Stardew Valley** 1.6 (Steam ou GOG), **BioShock Remastered** (Steam, à laisser ouvert), **The Binding of Isaac: Rebirth** avec l'extension Repentance (Steam, à laisser ouvert), **Undertale** (Steam) ou **Celeste**.
+- Un jeu principal : **Minecraft Java Edition**, déjà ouvert au moins une fois avec votre compte, **Stardew Valley** 1.6 (Steam ou GOG), **Terraria** avec tModLoader, gratuit (les deux dans Steam, à laisser ouvert), **BioShock Remastered** (Steam, à laisser ouvert), **The Binding of Isaac: Rebirth** avec l'extension Repentance (Steam, à laisser ouvert), **Undertale** (Steam) ou **Celeste**.
 - Au moins un autre de ces jeux, pour les épreuves (Celeste, Isaac et Undertale ne peuvent pas être principal et secondaire dans la même partie) :
   - **Celeste** (Steam ou Epic). Avec Steam, laissez Steam ouvert ;
   - **The Binding of Isaac: Rebirth** avec l'extension Repentance (Steam, à laisser ouvert) : des combats de boss, avec un équipement donné ;
@@ -37,7 +37,7 @@ Au premier lancement, Windows peut afficher « Windows a protégé votre ordinat
 3. Dans « Vos jeux », cliquez sur **Préparer** à côté des jeux qui le demandent. Nexus installe ce qu'il faut, avec votre accord. Avec Trackmania, ouvrez-le dès maintenant.
 4. Cliquez sur **Lancer la partie**, puis sur **Ouvrir** à côté de vos jeux.
 5. Avec Minecraft : dans son launcher, choisissez le profil **Nexus**, à gauche du bouton Jouer (**Nexus 1.16.1** pour cette version).
-6. Dans Minecraft, créez un nouveau monde. Dans Stardew Valley, choisissez « Nouveau ». Dans Celeste, l'histoire commence toute seule. Dans BioShock et Isaac, choisissez « Nouvelle partie » (« New Run » dans Isaac).
+6. Dans Minecraft, créez un nouveau monde. Dans Stardew Valley, choisissez « Nouveau ». Dans Terraria, choisissez « Un joueur », puis créez un personnage et un monde. Dans Celeste, l'histoire commence toute seule. Dans BioShock et Isaac, choisissez « Nouvelle partie » (« New Run » dans Isaac).
 
 L'onglet **Aide** de Nexus répond aux questions courantes.
 
